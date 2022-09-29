@@ -12,5 +12,7 @@ Hello all!
 
 Contents will be updated frequently..
 
+Link : https://github.com/SandhiyaRa/Useful-Resources/wiki/Home
+
 ![image](https://user-images.githubusercontent.com/93560075/193088176-c1400ddc-755f-4958-9efa-4a81b5159315.png)
 
